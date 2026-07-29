@@ -1,4 +1,4 @@
-# Retail Sales Intelligence Dashboard
+# Adventure Works Retail Sales Dashboard
 
 A multi-page Power BI dashboard analyzing sales, returns, and customer behavior for a global retail business (built on the AdventureWorks retail dataset), with a dynamic what-if price simulation feature.
 
@@ -43,14 +43,13 @@ See [`docs/dax-measures.md`](./docs/dax-measures.md) for the full measure list w
 
 ## File
 
-- [`Retail_Sales_Intelligence_Dashboard.pbix`](./Retail_Sales_Intelligence_Dashboard.pbix) — open in Power BI Desktop to explore the live model and report
+- [`AdventureWorks_Retail_Sales_Dashboard.pbix`](./AdventureWorks_Retail_Sales_Dashboard.pbix) — open in Power BI Desktop to explore the live model and report
 
 ## Screenshots
 
-```md
+
 ![Executive Dashboard](./screenshots/executive-dashboard.png)
 ![Map](./screenshots/map.png)
 ![Customer Detail](./screenshots/customer-detail.png)
 ![Product Detail](./screenshots/product-detail.png)
 ![Category Tooltip](./screenshots/category-tooltip.png)
-```

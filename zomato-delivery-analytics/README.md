@@ -43,8 +43,6 @@ See [`docs/dax-measures.md`](./docs/dax-measures.md) for the full measure list w
 
 ## Screenshots
 
-```md
 ![Executive Overview](./screenshots/executive-overview.png)
 ![Restaurant Performance](./screenshots/restaurant-performance.png)
 ![Delivery & Rider Performance](./screenshots/delivery-&-rider-performance.png)
-```

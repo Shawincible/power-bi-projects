@@ -1,6 +1,6 @@
 # Power BI Projects
 
-A collection of end-to-end Power BI dashboards, each covering data modeling, DAX measure design, and dashboard/UX development. This repo is the Power BI counterpart to my [SQL Projects repo](#) — SQL is used upstream for data extraction/cleaning where applicable, and Power BI is used here for the semantic model and visualization layer.
+A collection of end-to-end Power BI dashboards, each covering data modeling, DAX measure design, and dashboard/UX development.
 
 ## Projects
 
@@ -37,6 +37,11 @@ Each project folder is self-contained: open the `.pbix` in Power BI Desktop to e
 - Dashboard/report design (multi-page navigation, tooltips, drillthrough, bookmarks)
 - Business-focused KPI design for retail and operations domains
 
-## Author
+## 📫 Connect with Me
 
-Feel free to connect if you have questions about the modeling or DAX approach used in either project.
+- **GitHub:** [Shawincible](https://github.com/Shawincible)
+- **LinkedIn:** [shawincible](https://www.linkedin.com/in/shawincible/)
+
+---
+
+⭐ *If you find these projects useful, feel free to star this repo!*

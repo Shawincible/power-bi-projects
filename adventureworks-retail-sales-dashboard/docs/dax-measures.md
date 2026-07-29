@@ -1,4 +1,4 @@
-# DAX Measures — Retail Sales Intelligence Dashboard
+# DAX Measures — Adventure Works Retail Sales Dashboard
 
 All measures live in `Measure_Table`. Extracted directly from the model.
 
@@ -80,11 +80,10 @@ Revenue Target = [Previous Month] * 1.1
 Order Target = [Previous Month Orders] * 1.1
 Profit Target = [Previous Month Profit] * 1.1
 
-Revenue Target Gap = [Total Orders] - [Order Target]
+Revenue Target Gap = [Total Revenue] - [Revenue Target]
 Order Target Gap = [Total Orders] - [Order Target]
 Profit Target Gap = [Total Profit] - [Profit Target]
 ```
-> Note: `Revenue Target Gap` and `Order Target Gap` are currently identical expressions (both compare Total Orders to Order Target). Worth revisiting if the intent was for Revenue Target Gap to compare `[Total Revenue] - [Revenue Target]`.
 
 ## What-If Price Simulation (Field Parameter Pattern)
 ```DAX
