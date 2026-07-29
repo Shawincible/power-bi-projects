@@ -6,15 +6,15 @@ A collection of end-to-end Power BI dashboards, each covering data modeling, DAX
 
 | Project | Domain | Highlights |
 |---|---|---|
-| [Retail Sales Intelligence Dashboard](./retail-sales-intelligence-dashboard) | Retail / E-commerce Sales | Star-schema model, sales & returns analysis, dynamic field-parameter metrics, what-if price simulation |
+| [AdventureWorks Retail Sales Dashboard](./adventureworks-retail-sales-dashboard) | Retail / E-commerce Sales | Star-schema model, sales & returns analysis, dynamic field-parameter metrics, what-if price simulation |
 | [Zomato Delivery Analytics](./zomato-delivery-analytics) | Food Delivery Operations | Order/delivery/rider performance, time-intelligence measures, operational KPI dashboard |
 
 ## Repo Structure
 
 ```
 power-bi-projects/
-├── retail-sales-intelligence-dashboard/
-│   ├── Retail_Sales_Intelligence_Dashboard.pbix
+├── adventureworks-retail-sales-dashboard/
+│   ├── AdventureWorks_Retail_Sales_Dashboard.pbix
 │   ├── README.md
 │   ├── docs/
 │   │   └── dax-measures.md

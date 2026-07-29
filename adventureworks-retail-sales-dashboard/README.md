@@ -1,4 +1,4 @@
-# Adventure Works Retail Sales Dashboard
+# AdventureWorks Retail Sales Dashboard
 
 A multi-page Power BI dashboard analyzing sales, returns, and customer behavior for a global retail business (built on the AdventureWorks retail dataset), with a dynamic what-if price simulation feature.
 
